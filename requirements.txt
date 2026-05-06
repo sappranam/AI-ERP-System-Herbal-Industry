@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+tensorflow
+seaborn
+mlxtend
+pillow
+pytesseract
+opencv-python
+statsmodels
